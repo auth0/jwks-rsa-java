@@ -1,5 +1,12 @@
 # Change Log
 
+## [0.24.3](https://github.com/auth0/jwks-rsa-java/tree/0.24.3) (2026-12-17)
+[Full Changelog](https://github.com/auth0/jwks-rsa-java/compare/0.24.2...0.24.3)
+
+**Added**
+- bump: guava to 33.8.0-jre [\#306](https://github.com/auth0/jwks-rsa-java/pull/306) ([tanya732](https://github.com/tanya732))
+- fix: bump jackson-databind to 2.23.1 [\#301](https://github.com/auth0/jwks-rsa-java/pull/301) ([tanya732](https://github.com/tanya732))
+
 ## [0.24.2](https://github.com/auth0/jwks-rsa-java/tree/0.24.2) (2026-10-29)
 [Full Changelog](https://github.com/auth0/jwks-rsa-java/compare/0.24.1...0.24.2)
 
